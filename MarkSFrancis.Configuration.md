@@ -10,6 +10,8 @@
   - [AppSettingsContainsKey(key)](#M-MarkSFrancis-Configuration-Config-AppSettingsContainsKey-System-String- 'MarkSFrancis.Configuration.Config.AppSettingsContainsKey(System.String)')
   - [Default()](#M-MarkSFrancis-Configuration-Config-Default 'MarkSFrancis.Configuration.Config.Default')
   - [GetAppSetting(key)](#M-MarkSFrancis-Configuration-Config-GetAppSetting-System-String- 'MarkSFrancis.Configuration.Config.GetAppSetting(System.String)')
+  - [GetAppSetting\`\`1(key)](#M-MarkSFrancis-Configuration-Config-GetAppSetting``1-System-String- 'MarkSFrancis.Configuration.Config.GetAppSetting``1(System.String)')
+  - [GetAppSetting\`\`1(key,converter)](#M-MarkSFrancis-Configuration-Config-GetAppSetting``1-System-String,System-Func{System-String,``0}- 'MarkSFrancis.Configuration.Config.GetAppSetting``1(System.String,System.Func{System.String,``0})')
   - [GetConnectionString(key)](#M-MarkSFrancis-Configuration-Config-GetConnectionString-System-String- 'MarkSFrancis.Configuration.Config.GetConnectionString(System.String)')
   - [TryGetAppSetting(key,value)](#M-MarkSFrancis-Configuration-Config-TryGetAppSetting-System-String,System-String@- 'MarkSFrancis.Configuration.Config.TryGetAppSetting(System.String,System.String@)')
 
@@ -113,6 +115,41 @@ Get a key's value from the application settings
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | key | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The key for the connection string to retrieve |
+
+<a name='M-MarkSFrancis-Configuration-Config-GetAppSetting``1-System-String-'></a>
+### GetAppSetting\`\`1(key) `method` [#](#M-MarkSFrancis-Configuration-Config-GetAppSetting``1-System-String- 'Go To Here') [=](#contents 'Back To Contents')
+
+##### Summary
+
+Get a key's value from the application settings, converting it from a string to the given type
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| key | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The key for the connection string to retrieve |
+
+<a name='M-MarkSFrancis-Configuration-Config-GetAppSetting``1-System-String,System-Func{System-String,``0}-'></a>
+### GetAppSetting\`\`1(key,converter) `method` [#](#M-MarkSFrancis-Configuration-Config-GetAppSetting``1-System-String,System-Func{System-String,``0}- 'Go To Here') [=](#contents 'Back To Contents')
+
+##### Summary
+
+Get a key's value from the application settings, converting it from a string to the given type
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| key | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The key for the connection string to retrieve |
+| converter | [System.Func{System.String,\`\`0}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{System.String,``0}') | The converter to use to convert from the loaded value to `T` |
 
 <a name='M-MarkSFrancis-Configuration-Config-GetConnectionString-System-String-'></a>
 ### GetConnectionString(key) `method` [#](#M-MarkSFrancis-Configuration-Config-GetConnectionString-System-String- 'Go To Here') [=](#contents 'Back To Contents')
