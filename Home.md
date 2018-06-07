@@ -29,6 +29,8 @@
 
 [MarkSFrancis.AspNet.Core.Modals](MarkSFrancis.AspNet.Core.Modals)
 
+[MarkSFrancis.AspNet.Core.Rest](MarkSFrancis.AspNet.Core.Rest)
+
 #### Windows
 [MarkSFrancis.AspNet.Windows](MarkSFrancis.AspNet.Windows)
 
