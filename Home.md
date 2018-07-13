@@ -10,8 +10,6 @@
 
 [MarkSFrancis.Console](MarkSFrancis.Console)
 
-[MarkSFrancis.Data](MarkSFrancis.Data)
-
 [MarkSFrancis.Drawing](MarkSFrancis.Drawing)
 
 [MarkSFrancis.Random](MarkSFrancis.Random)
@@ -35,6 +33,14 @@
 [MarkSFrancis.AspNet.Windows](MarkSFrancis.AspNet.Windows)
 
 [MarkSFrancis.AspNet.Windows.Modals](MarkSFrancis.AspNet.Windows.Modals)
+
+## Data
+
+[MarkSFrancis.Data](MarkSFrancis.Data)
+
+#### Core
+
+[MarkSFrancis.Data.EFCore](MarkSFrancis.Data.EFCore)
 
 ## IO
 [MarkSFrancis.IO](MarkSFrancis.IO)
