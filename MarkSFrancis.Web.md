@@ -30,11 +30,14 @@
   - [Json](#F-MarkSFrancis-Web-Models-ContentType-Json 'MarkSFrancis.Web.Models.ContentType.Json')
   - [Text](#F-MarkSFrancis-Web-Models-ContentType-Text 'MarkSFrancis.Web.Models.ContentType.Text')
 - [FluentRequest](#T-MarkSFrancis-Web-Fluent-FluentRequest 'MarkSFrancis.Web.Fluent.FluentRequest')
+  - [AppendHeader(key,value)](#M-MarkSFrancis-Web-Fluent-FluentRequest-AppendHeader-System-String,System-String- 'MarkSFrancis.Web.Fluent.FluentRequest.AppendHeader(System.String,System.String)')
+  - [AppendHeaders(headers)](#M-MarkSFrancis-Web-Fluent-FluentRequest-AppendHeaders-System-Collections-Generic-IEnumerable{System-Collections-Generic-KeyValuePair{System-String,System-String}}- 'MarkSFrancis.Web.Fluent.FluentRequest.AppendHeaders(System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}})')
   - [Send(method)](#M-MarkSFrancis-Web-Fluent-FluentRequest-Send-System-Net-Http-HttpMethod- 'MarkSFrancis.Web.Fluent.FluentRequest.Send(System.Net.Http.HttpMethod)')
   - [Send(method)](#M-MarkSFrancis-Web-Fluent-FluentRequest-Send-System-String- 'MarkSFrancis.Web.Fluent.FluentRequest.Send(System.String)')
   - [SendWithJsonResponse\`\`1(method)](#M-MarkSFrancis-Web-Fluent-FluentRequest-SendWithJsonResponse``1-System-Net-Http-HttpMethod- 'MarkSFrancis.Web.Fluent.FluentRequest.SendWithJsonResponse``1(System.Net.Http.HttpMethod)')
   - [SendWithJsonResponse\`\`1(method)](#M-MarkSFrancis-Web-Fluent-FluentRequest-SendWithJsonResponse``1-System-String- 'MarkSFrancis.Web.Fluent.FluentRequest.SendWithJsonResponse``1(System.String)')
-  - [UseHeaders(headers)](#M-MarkSFrancis-Web-Fluent-FluentRequest-UseHeaders-System-Collections-Generic-IReadOnlyDictionary{System-String,System-String}- 'MarkSFrancis.Web.Fluent.FluentRequest.UseHeaders(System.Collections.Generic.IReadOnlyDictionary{System.String,System.String})')
+  - [UseHeaders(headers)](#M-MarkSFrancis-Web-Fluent-FluentRequest-UseHeaders-System-Net-Http-Headers-HttpRequestHeaders- 'MarkSFrancis.Web.Fluent.FluentRequest.UseHeaders(System.Net.Http.Headers.HttpRequestHeaders)')
+  - [UseHeaders(headers)](#M-MarkSFrancis-Web-Fluent-FluentRequest-UseHeaders-System-Collections-Generic-IEnumerable{System-Collections-Generic-KeyValuePair{System-String,System-String}}- 'MarkSFrancis.Web.Fluent.FluentRequest.UseHeaders(System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}})')
   - [UseUrl(baseUrl,urlSegments)](#M-MarkSFrancis-Web-Fluent-FluentRequest-UseUrl-System-String,System-String[]- 'MarkSFrancis.Web.Fluent.FluentRequest.UseUrl(System.String,System.String[])')
   - [UseUrl(baseUrl,urlSegments)](#M-MarkSFrancis-Web-Fluent-FluentRequest-UseUrl-System-String,System-Collections-Generic-IEnumerable{System-String}- 'MarkSFrancis.Web.Fluent.FluentRequest.UseUrl(System.String,System.Collections.Generic.IEnumerable{System.String})')
   - [WithBody(contentType,body)](#M-MarkSFrancis-Web-Fluent-FluentRequest-WithBody-System-String,System-String- 'MarkSFrancis.Web.Fluent.FluentRequest.WithBody(System.String,System.String)')
@@ -364,6 +367,41 @@ MarkSFrancis.Web.Fluent
 
 A fluent web request builder to help manage all the optional properties presented by an [ApiRequestMessage](#T-MarkSFrancis-Web-Models-Request-ApiRequestMessage 'MarkSFrancis.Web.Models.Request.ApiRequestMessage')
 
+<a name='M-MarkSFrancis-Web-Fluent-FluentRequest-AppendHeader-System-String,System-String-'></a>
+### AppendHeader(key,value) `method` [#](#M-MarkSFrancis-Web-Fluent-FluentRequest-AppendHeader-System-String,System-String- 'Go To Here') [=](#contents 'Back To Contents')
+
+##### Summary
+
+Add a specified header
+
+##### Returns
+
+This [FluentRequest](#T-MarkSFrancis-Web-Fluent-FluentRequest 'MarkSFrancis.Web.Fluent.FluentRequest')
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| key | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The key for the header to append to the current headers in the request |
+| value | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The value for the header to append to the current headers in the request |
+
+<a name='M-MarkSFrancis-Web-Fluent-FluentRequest-AppendHeaders-System-Collections-Generic-IEnumerable{System-Collections-Generic-KeyValuePair{System-String,System-String}}-'></a>
+### AppendHeaders(headers) `method` [#](#M-MarkSFrancis-Web-Fluent-FluentRequest-AppendHeaders-System-Collections-Generic-IEnumerable{System-Collections-Generic-KeyValuePair{System-String,System-String}}- 'Go To Here') [=](#contents 'Back To Contents')
+
+##### Summary
+
+Add a specified collection of headers
+
+##### Returns
+
+This [FluentRequest](#T-MarkSFrancis-Web-Fluent-FluentRequest 'MarkSFrancis.Web.Fluent.FluentRequest')
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| headers | [System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}}') | The headers to append to the current headers in the request |
+
 <a name='M-MarkSFrancis-Web-Fluent-FluentRequest-Send-System-Net-Http-HttpMethod-'></a>
 ### Send(method) `method` [#](#M-MarkSFrancis-Web-Fluent-FluentRequest-Send-System-Net-Http-HttpMethod- 'Go To Here') [=](#contents 'Back To Contents')
 
@@ -444,8 +482,8 @@ The response from the API in a format ready for JSON deserialization
 | ---- | ----------- |
 | TResponse | The format of the data to send |
 
-<a name='M-MarkSFrancis-Web-Fluent-FluentRequest-UseHeaders-System-Collections-Generic-IReadOnlyDictionary{System-String,System-String}-'></a>
-### UseHeaders(headers) `method` [#](#M-MarkSFrancis-Web-Fluent-FluentRequest-UseHeaders-System-Collections-Generic-IReadOnlyDictionary{System-String,System-String}- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-MarkSFrancis-Web-Fluent-FluentRequest-UseHeaders-System-Net-Http-Headers-HttpRequestHeaders-'></a>
+### UseHeaders(headers) `method` [#](#M-MarkSFrancis-Web-Fluent-FluentRequest-UseHeaders-System-Net-Http-Headers-HttpRequestHeaders- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -459,7 +497,24 @@ This [FluentRequest](#T-MarkSFrancis-Web-Fluent-FluentRequest 'MarkSFrancis.Web.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| headers | [System.Collections.Generic.IReadOnlyDictionary{System.String,System.String}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IReadOnlyDictionary 'System.Collections.Generic.IReadOnlyDictionary{System.String,System.String}') | The headers to send with the request |
+| headers | [System.Net.Http.Headers.HttpRequestHeaders](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Net.Http.Headers.HttpRequestHeaders 'System.Net.Http.Headers.HttpRequestHeaders') | The headers to send with the request |
+
+<a name='M-MarkSFrancis-Web-Fluent-FluentRequest-UseHeaders-System-Collections-Generic-IEnumerable{System-Collections-Generic-KeyValuePair{System-String,System-String}}-'></a>
+### UseHeaders(headers) `method` [#](#M-MarkSFrancis-Web-Fluent-FluentRequest-UseHeaders-System-Collections-Generic-IEnumerable{System-Collections-Generic-KeyValuePair{System-String,System-String}}- 'Go To Here') [=](#contents 'Back To Contents')
+
+##### Summary
+
+Use a specified collection of headers
+
+##### Returns
+
+This [FluentRequest](#T-MarkSFrancis-Web-Fluent-FluentRequest 'MarkSFrancis.Web.Fluent.FluentRequest')
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| headers | [System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}}') | The headers to send with the request |
 
 <a name='M-MarkSFrancis-Web-Fluent-FluentRequest-UseUrl-System-String,System-String[]-'></a>
 ### UseUrl(baseUrl,urlSegments) `method` [#](#M-MarkSFrancis-Web-Fluent-FluentRequest-UseUrl-System-String,System-String[]- 'Go To Here') [=](#contents 'Back To Contents')
